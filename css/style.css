@@ -1,0 +1,58 @@
+
+:root {
+    --primary: #3b82f6;
+    --dark-blue: #0f172a;
+    --light-bg: #f8fafc;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--light-bg);
+    color: #1e293b;
+}
+
+.sidebar {
+    background: var(--dark-blue);
+}
+
+.nav-link {
+    font-weight: 500;
+    padding: 0.8rem 1.2rem;
+    transition: all 0.2s;
+}
+
+.nav-link:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.card {
+    border-radius: 1rem;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background: var(--primary);
+    border: none;
+    padding: 0.6rem 1.2rem;
+}
+
+.form-control {
+    padding: 0.75rem 1rem;
+    border-color: #e2e8f0;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+}
+
+.badge {
+    padding: 0.5em 0.8em;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f1f5f9;
+}

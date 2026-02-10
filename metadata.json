@@ -1,0 +1,7 @@
+{
+  "name": "Lumina E-Library",
+  "description": "A comprehensive digital library management system with roles for Admin, Librarian, and Readers. Features include book inventory management, real-time borrowing tracking, and AI-powered recommendations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
